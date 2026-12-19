@@ -5,6 +5,6 @@ export type MenuItem = {
 }
 
 
-export type OrdeItem = MenuItem & {
+export type OrderItem = MenuItem & {
     quantity: number
 }

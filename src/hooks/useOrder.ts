@@ -1,8 +1,8 @@
 import { useState } from "react"
-import type { OrdeItem, MenuItem } from "../types"
+import type { OrderItem, MenuItem } from "../types"
 
 export default function useOrder() {
-    const [order, setOrder] = useState<OrdeItem[]>([])
+    const [order, setOrder] = useState<OrderItem[]>([])
 
     const addItem = (item: MenuItem) => {
         const itemExist = order.find(orderItem => orderItem.id === item.id)
@@ -20,7 +20,7 @@ export default function useOrder() {
             setOrder([...order, newItem])
         }
     }
-    console.log(order)
+
 
 
     return {
